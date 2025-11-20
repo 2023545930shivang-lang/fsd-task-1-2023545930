@@ -1,0 +1,21 @@
+{
+  "name": "student-record-manager",
+  "version": "1.0.0",
+  "description": "Mini in-memory Student Record Manager (Task 1) - Express API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "express",
+    "student",
+    "api",
+    "task"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
